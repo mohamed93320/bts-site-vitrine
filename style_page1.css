@@ -1,0 +1,48 @@
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  align-items: center;
+}
+
+.Antoine {
+  color: white;
+  font-size: 30px;
+}
+
+.accueil {
+  color: white;
+  font-size: 30px;
+  padding-right: 20px;
+}
+
+.menu {
+  color: white;
+  font-size: 30px;
+}
+
+.navigation2 {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  align-items: center;
+}
+
+.contact {
+  color: white;
+}
+
+.lien {
+  color: white;
+}
+
+.body_menu {
+  background-image: url("image/backgroundmenu.avif");
+  background-size: cover;
+  margin-bottom: 0px;
+}
