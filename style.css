@@ -1,0 +1,48 @@
+h1 {
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+}
+
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+header a {
+    color: white;
+}
+
+a {
+    padding-right: 20px;
+    font-size: 40px;
+}
+
+
+.description {
+    display: flex;     
+    align-items: stretch;
+    justify-content: center;  
+    gap: 20px;                
+    padding: 0px;
+    margin: 0px;
+}
+  
+.block {
+    width: 150px;             /* largeur fixe en pixels */
+    background-color: chocolate;  
+}
+  
+.text {
+   max-width: 500px;         /* largeur max du texte */
+   text-align: center;
+}
+
+.description p {
+    font-size: 40px;
+}
