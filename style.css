@@ -34,7 +34,7 @@ a {
 }
   
 .block {
-    width: 150px;             /* largeur fixe en pixels */
+    width: 500px;             /* largeur fixe en pixels */
     background-color: chocolate;  
 }
   
@@ -45,4 +45,9 @@ a {
 
 .description p {
     font-size: 40px;
+}
+
+body {
+    background-image: url(images/backgroundaccueil.avif);
+    background-size: cover;
 }
